@@ -1,0 +1,26 @@
+digraph G { rankdir=TB; graph [bgcolor="white", pad="0.16", nodesep="0.32", ranksep="0.43", splines=polyline, fontname="Noto Sans CJK TC", labelloc=t, fontsize=20, label="分散式 MCP 與多 BOT / Distributed MCP and multi-BOT collaboration"];
+node [shape=box, style="rounded,filled", margin="0.16,0.10", fontname="Noto Sans CJK TC", fontsize=13, penwidth=1.4, fontcolor="#162B3D"];
+edge [fontname="Noto Sans CJK TC", fontsize=10, color="#526778", fontcolor="#344A5A", arrowsize=0.7];
+A [label="人類專家與員工\nHuman experts and staff", fillcolor="#FFF4D9", color="#B17911"];
+B [label="Mattermost｜聊天、任務、成果\nChat, tasks and deliverables", fillcolor="#E9F0FB", color="#305CA7"];
+C [label="電力 BOT｜Hermes\nPower BOT", fillcolor="#E9F0FB", color="#305CA7"];
+D [label="品質 BOT｜Hermes\nQuality BOT", fillcolor="#E9F0FB", color="#305CA7"];
+E [label="採購 BOT｜Hermes\nProcurement BOT", fillcolor="#E9F0FB", color="#305CA7"];
+F [label="電力 MCP＋授權工具\nPower MCP + restricted tools", fillcolor="#E7F4E9", color="#3A7951"];
+G [label="品質 MCP＋授權工具\nQuality MCP + restricted tools", fillcolor="#E7F4E9", color="#3A7951"];
+H [label="採購 MCP＋授權工具\nProcurement MCP + restricted tools", fillcolor="#E7F4E9", color="#3A7951"];
+I [label="身分、父子任務、結果、狀態紀錄\nIdentity, parent/child tasks, results, states", fillcolor="#E4F5F5", color="#147C87"];
+A -> B [label="分派／覆核 / Assign/review"];
+B -> C [label="角色授權 / Role scope"];
+B -> D [label="角色授權 / Role scope"];
+B -> E [label="角色授權 / Role scope"];
+C -> F [label="受權 / Authorized"];
+D -> G [label="受權 / Authorized"];
+E -> H [label="受權 / Authorized"];
+C -> D [label="委派 / Delegate"];
+D -> E [label="委派 / Delegate"];
+C -> I [label="追蹤 / Trace"];
+D -> I [label="追蹤 / Trace"];
+E -> I [label="追蹤 / Trace"];
+I -> B [label="成果回報 / Report"];
+}

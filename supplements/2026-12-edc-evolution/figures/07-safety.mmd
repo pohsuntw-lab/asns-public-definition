@@ -1,0 +1,22 @@
+flowchart TB
+    A["物理現場 / Physical site"]
+    style A fill:#E4F5F5,stroke:#147C87,color:#162B3D
+    B["ASNS｜唯讀證據 / Read-only evidence"]
+    style B fill:#E4F5F5,stroke:#147C87,color:#162B3D
+    C["EDC BOT｜分析、建議、任務<br/>Analysis, recommendation, tasks"]
+    style C fill:#E9F0FB,stroke:#305CA7,color:#162B3D
+    D{"人員審核與有效授權？<br/>Human review and valid authorization?"}
+    style D fill:#FFF4D9,stroke:#B17911,color:#162B3D
+    E["拒絕物理輸出／記錄<br/>Reject physical output / log"]
+    style E fill:#FCE7E6,stroke:#B34D49,color:#162B3D
+    F["經獨立工程治理的操作決策<br/>Independently governed operating decision"]
+    style F fill:#FFF4D9,stroke:#B17911,color:#162B3D
+    G["PLC / SCADA / SIS / 安全聯鎖<br/>Independent deterministic control / interlocks"]
+    style G fill:#E4F5F5,stroke:#147C87,color:#162B3D
+    A -->|"旁路採集 / Parallel acquisition"| B
+    B -->|"可追溯證據 / Traceable evidence"| C
+    C -->|"建議，非控制 / Recommendation, not control"| D
+    D -->|"否 / No"| E
+    D -->|"是／不等於直接輸出 / Yes, no direct output"| F
+    F -->|"依獨立程序 / Independent procedure"| G
+    G -->|"高速閉環 / High-speed loop"| A

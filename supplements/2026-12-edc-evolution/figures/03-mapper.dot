@@ -1,0 +1,22 @@
+digraph G { rankdir=TB; graph [bgcolor="white", pad="0.16", nodesep="0.32", ranksep="0.43", splines=polyline, fontname="Noto Sans CJK TC", labelloc=t, fontsize=20, label="AI Mapper 與具象 Tag / AI Mapper and Embodied Tag"];
+node [shape=box, style="rounded,filled", margin="0.16,0.10", fontname="Noto Sans CJK TC", fontsize=13, penwidth=1.4, fontcolor="#162B3D"];
+edge [fontname="Noto Sans CJK TC", fontsize=10, color="#526778", fontcolor="#344A5A", arrowsize=0.7];
+A [label="設備協議說明書\nEquipment protocol manual", fillcolor="#FFF4D9", color="#B17911"];
+B [label="AI Mapper｜解析候選映射\nCandidate mapping", fillcolor="#E9F0FB", color="#305CA7"];
+C [label="唯讀試讀｜狀態、時間、來源\nRead-only trial: state, time, source", fillcolor="#E4F5F5", color="#147C87"];
+D [label="映射驗證與人工核准？\nVerified and approved?", fillcolor="#FFF4D9", color="#B17911",shape=diamond,style=filled];
+E [label="退回修訂／不註冊\nRevise / do not register", fillcolor="#FCE7E6", color="#B34D49"];
+F [label="具象 Tag｜版本、UID + CID\nVersioned semantic mapping", fillcolor="#E7F4E9", color="#3A7951"];
+G [label="獨立證據准入驗證？\nSeparate L1 admission verified?", fillcolor="#FFF4D9", color="#B17911",shape=diamond,style=filled];
+H [label="L1-V / L1-S｜保留血統\nEligible evidence with lineage", fillcolor="#E4F5F5", color="#147C87"];
+I [label="不取得 L1 資格\nRetain original standing", fillcolor="#FCE7E6", color="#B34D49"];
+A -> B [label="提交 / Submit"];
+B -> C [label="候選 / Candidate"];
+C -> D [label="試讀證據 / Trial evidence"];
+D -> E [label="否 / No"];
+E -> B [label="修訂 / Revise"];
+D -> F [label="是 / Yes"];
+F -> G [label="評審 / Evaluate"];
+G -> H [label="是 / Yes"];
+G -> I [label="否 / No"];
+}

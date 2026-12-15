@@ -14,7 +14,41 @@ This repository asks a foundational question: **What kind of perception and memo
 
 ---
 
-## Latest Release / 最新版本
+## 2026-12 EDC Technical Evolution / EDC 技術演進
+
+[![Supplement DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25220126.svg)](https://doi.org/10.5281/zenodo.25220126)
+
+**Supplement 1.0 — From Evidence-First Industrial AI to Expert Digital Counterparts: A Technical Evolution Supplement to ASNS v1.4**
+
+**Supplement 1.0 — 從證據優先工業 AI 到專家數位分身：ASNS v1.4 技術演進補充文件**
+
+| Language | Full text | Formatted PDF |
+|---|---|---|
+| 繁體中文 | [線上全文](./supplements/2026-12-edc-evolution/ASNS_EDC_Evolution_ZH-TW.md) | [PDF](./supplements/2026-12-edc-evolution/ASNS_EDC_Evolution_ZH-TW.pdf) |
+| English | [Full text](./supplements/2026-12-edc-evolution/ASNS_EDC_Evolution_EN.md) | [PDF](./supplements/2026-12-edc-evolution/ASNS_EDC_Evolution_EN.pdf) |
+
+[Supplement overview](./supplements/2026-12-edc-evolution/) · [Architecture](./supplements/2026-12-edc-evolution/ARCHITECTURE.md) · [Verification A01–A10](./supplements/2026-12-edc-evolution/VERIFICATION.md) · [Citation](./supplements/2026-12-edc-evolution/CITATION.cff) · [SHA-256](./supplements/2026-12-edc-evolution/SHA256SUMS)
+
+| Term / 名詞 | Role / 定義 |
+|---|---|
+| ASNS — AI Sensory Neural System | Physical evidence governance architecture and methodology / 物理證據治理架構與方法論 |
+| Historical EDC — EdgeAI Data Core | Historical edge evidence core / 歷史邊緣資料核心 |
+| Current EDC — Expert Digital Counterpart | Tool for experts to build and govern their digital counterparts / 現行專家數位分身產品與工具 |
+| Embodied Digital Craftsman | Outcome created by experts using EDC / 專家使用 EDC 形成之具象數位達人成果，非產品名稱 |
+
+![ASNS and current EDC logical architecture](./supplements/2026-12-edc-evolution/figures/02-architecture.svg)
+
+The current EDC integrates optional physical sensing, ASNS evidence governance, AI Mapper and Embodied Tag (distinct from the vCAN protocol), Golden Baselines, governed MCP knowledge services, Hermes Agent and Mattermost collaboration. The original ASNS evidence identity, source-admission, review, replay, and independent safety boundaries remain intact; A01–A10 are supplemental verification requirements, not successful deployment acceptance.
+
+現行 EDC 整合按需物理感知、ASNS 證據治理、AI Mapper 與具象 Tag（與 vCAN 通訊協定不同）、黃金基線、受治理 MCP 知識服務、Hermes Agent 及 Mattermost 聊天協作。原 ASNS 證據身分、來源准入、審核、回放及獨立安全邊界均維持；A01–A10 為新驗證規範，不代表實機驗收通過。
+
+**Citation / 引用：** CHUEH, P. (2026). *From Evidence-First Industrial AI to Expert Digital Counterparts: A Technical Evolution Supplement to ASNS v1.4* (Supplement 1.0). Embodied Worker Co., Ltd. https://doi.org/10.5281/zenodo.25220126
+
+**Historical records / 歷史出版紀錄：** [ASNS v1.4 DOI](https://doi.org/10.5281/zenodo.22064492) · [ASNS Concept DOI](https://doi.org/10.5281/zenodo.21989553) · [Data Purity v2.2](./data-purity/). The original definitions below retain the historical EdgeAI Data Core usage of EDC. The original root SHA256SUMS is a historical v1.3 manifest, not the integrity manifest of this updated README. / 以下歷史原文使用 EdgeAI Data Core 名稱；原根目錄 SHA256SUMS 為 v1.3 歷史清單，不適用於本次更新的索引。補充文件完整性請使用其獨立清單。
+
+---
+
+## Historical ASNS Release / 歷史 ASNS 版本
 
 ### ASNS Public Definition White Paper v1.4
 

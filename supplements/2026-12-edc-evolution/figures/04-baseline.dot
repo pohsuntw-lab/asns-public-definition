@@ -1,0 +1,28 @@
+digraph G { rankdir=TB; graph [bgcolor="white", pad="0.16", nodesep="0.32", ranksep="0.43", splines=polyline, fontname="Noto Sans CJK TC", labelloc=t, fontsize=20, label="黃金基線與行為偏差 / Golden Baseline and deviation"];
+node [shape=box, style="rounded,filled", margin="0.16,0.10", fontname="Noto Sans CJK TC", fontsize=13, penwidth=1.4, fontcolor="#162B3D"];
+edge [fontname="Noto Sans CJK TC", fontsize=10, color="#526778", fontcolor="#344A5A", arrowsize=0.7];
+A [label="L1｜可回放區間 / Replayable evidence", fillcolor="#E4F5F5", color="#147C87"];
+B [label="點＝事件；區段＝行為\nPoint = event; interval = behavior", fillcolor="#FFF4D9", color="#B17911"];
+C [label="專家核准工況與特徵\nExpert confirms regime and features", fillcolor="#FFF4D9", color="#B17911"];
+D [label="L2｜穩定編號、版本化基線\nStable ID and versioned baseline", fillcolor="#E7F4E9", color="#3A7951"];
+E [label="即時特徵：幅值、斜率、時間、順序、關聯\nLive features: amplitude, slope, duration, sequence, relation", fillcolor="#E4F5F5", color="#147C87"];
+F [label="可比對？／狀態與工況合格？\nComparable? Valid state and regime?", fillcolor="#FFF4D9", color="#B17911",shape=diamond,style=filled];
+G [label="確定性比對 / Deterministic comparison", fillcolor="#E4F5F5", color="#147C87"];
+H [label="正常範圍 / In range", fillcolor="#E4F5F5", color="#147C87"];
+I [label="偏差通知｜不等於故障\nDeviation alert ≠ diagnosis", fillcolor="#FCE7E6", color="#B34D49"];
+J [label="不可充分比對 / Insufficient evidence", fillcolor="#FCE7E6", color="#B34D49"];
+K [label="人工查證／處置與驗證\nHuman investigation, action and verification", fillcolor="#FFF4D9", color="#B17911"];
+L [label="L3｜經審判斷方法與條件\nReviewed method and conditions", fillcolor="#E7F4E9", color="#3A7951"];
+A -> B [label="回放 / Replay"];
+B -> C [label="標記 / Annotate"];
+C -> D [label="分類 / Classify"];
+A -> E [label="取得新區間 / New interval"];
+D -> F [label="基線版本 / Version"];
+E -> F [label="L2 特徵 / Features"];
+F -> J [label="否 / No"];
+F -> G [label="是 / Yes"];
+G -> H [label="符合 / In range"];
+G -> I [label="偏離 / Outside"];
+I -> K [label="任務 / Task"];
+K -> L [label="核准 / Approve"];
+}

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Cite this independent supplement separately from the historical ASNS v1.4 report."
+title: "From Evidence-First Industrial AI to Expert Digital Counterparts: A Technical Evolution Supplement to ASNS v1.4"
+type: report
+version: "Supplement 1.0"
+date-released: 2026-12-15
+doi: "10.5281/zenodo.25220126"
+authors:
+  - family-names: "CHUEH"
+    given-names: "POHSUN"
+repository-code: "https://github.com/pohsuntw-lab/asns-public-definition"
+url: "https://doi.org/10.5281/zenodo.25220126"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.22064492"
+    description: "Related historical ASNS v1.4 report — not the supplement DOI"
+  - type: doi
+    value: "10.5281/zenodo.21989553"
+    description: "Historical ASNS Concept DOI — not the supplement DOI"
+keywords:
+  - ASNS
+  - Evidence-First AI
+  - Expert Digital Counterpart
+  - Agentic AI
+  - MCP
+  - Golden Baseline
+  - Hermes
+  - Mattermost
+abstract: "An independent bilingual supplement describing the December 2026 EDC product positioning, evidence governance, professional knowledge services, Agentic AI, collaboration, and A01–A10 verification requirements. No deployment acceptance is claimed."

@@ -1,0 +1,37 @@
+flowchart TB
+    A["L1｜可回放區間 / Replayable evidence"]
+    style A fill:#E4F5F5,stroke:#147C87,color:#162B3D
+    B["點＝事件；區段＝行為<br/>Point = event; interval = behavior"]
+    style B fill:#FFF4D9,stroke:#B17911,color:#162B3D
+    C["專家核准工況與特徵<br/>Expert confirms regime and features"]
+    style C fill:#FFF4D9,stroke:#B17911,color:#162B3D
+    D["L2｜穩定編號、版本化基線<br/>Stable ID and versioned baseline"]
+    style D fill:#E7F4E9,stroke:#3A7951,color:#162B3D
+    E["即時特徵：幅值、斜率、時間、順序、關聯<br/>Live features: amplitude, slope, duration, sequence, relation"]
+    style E fill:#E4F5F5,stroke:#147C87,color:#162B3D
+    F{"可比對？／狀態與工況合格？<br/>Comparable? Valid state and regime?"}
+    style F fill:#FFF4D9,stroke:#B17911,color:#162B3D
+    G["確定性比對 / Deterministic comparison"]
+    style G fill:#E4F5F5,stroke:#147C87,color:#162B3D
+    H["正常範圍 / In range"]
+    style H fill:#E4F5F5,stroke:#147C87,color:#162B3D
+    I["偏差通知｜不等於故障<br/>Deviation alert ≠ diagnosis"]
+    style I fill:#FCE7E6,stroke:#B34D49,color:#162B3D
+    J["不可充分比對 / Insufficient evidence"]
+    style J fill:#FCE7E6,stroke:#B34D49,color:#162B3D
+    K["人工查證／處置與驗證<br/>Human investigation, action and verification"]
+    style K fill:#FFF4D9,stroke:#B17911,color:#162B3D
+    L["L3｜經審判斷方法與條件<br/>Reviewed method and conditions"]
+    style L fill:#E7F4E9,stroke:#3A7951,color:#162B3D
+    A -->|"回放 / Replay"| B
+    B -->|"標記 / Annotate"| C
+    C -->|"分類 / Classify"| D
+    A -->|"取得新區間 / New interval"| E
+    D -->|"基線版本 / Version"| F
+    E -->|"L2 特徵 / Features"| F
+    F -->|"否 / No"| J
+    F -->|"是 / Yes"| G
+    G -->|"符合 / In range"| H
+    G -->|"偏離 / Outside"| I
+    I -->|"任務 / Task"| K
+    K -->|"核准 / Approve"| L

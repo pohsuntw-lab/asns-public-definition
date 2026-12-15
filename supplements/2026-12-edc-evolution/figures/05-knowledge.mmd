@@ -1,0 +1,26 @@
+flowchart TB
+    A["原始文件 + 專家經驗<br/>Documents + expert experience"]
+    style A fill:#FFF4D9,stroke:#B17911,color:#162B3D
+    B["AI 結構化鍛造 / AI structuring"]
+    style B fill:#E9F0FB,stroke:#305CA7,color:#162B3D
+    C["JSON 候選知識 / Candidate knowledge"]
+    style C fill:#E7F4E9,stroke:#3A7951,color:#162B3D
+    D{"資料契約驗證？ / Contract valid?"}
+    style D fill:#FFF4D9,stroke:#B17911,color:#162B3D
+    E{"人工內容審核？ / Human approved?"}
+    style E fill:#FFF4D9,stroke:#B17911,color:#162B3D
+    F["退回或保持候選<br/>Return or remain candidate"]
+    style F fill:#FCE7E6,stroke:#B34D49,color:#162B3D
+    G["正式知識｜來源、版本、適用條件、權限<br/>Released knowledge: source, version, conditions, permissions"]
+    style G fill:#E7F4E9,stroke:#3A7951,color:#162B3D
+    H["MCP 專業服務｜受權查詢／工具<br/>MCP service: authorized retrieval / tools"]
+    style H fill:#E9F0FB,stroke:#305CA7,color:#162B3D
+    A -->|"輸入 / Input"| B
+    B -->|"產生 / Generate"| C
+    C -->|"檢查 / Validate"| D
+    D -->|"否 / No"| F
+    D -->|"是 / Yes"| E
+    E -->|"否 / No"| F
+    F -->|"修訂 / Revise"| B
+    E -->|"是 / Yes"| G
+    G -->|"發布 / Publish"| H
