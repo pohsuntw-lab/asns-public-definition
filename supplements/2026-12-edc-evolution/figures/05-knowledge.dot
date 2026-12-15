@@ -1,0 +1,21 @@
+digraph G { rankdir=TB; graph [bgcolor="white", pad="0.16", nodesep="0.32", ranksep="0.43", splines=polyline, fontname="Noto Sans CJK TC", labelloc=t, fontsize=20, label="MCP 知識鍛造 / Governed MCP knowledge forging"];
+node [shape=box, style="rounded,filled", margin="0.16,0.10", fontname="Noto Sans CJK TC", fontsize=13, penwidth=1.4, fontcolor="#162B3D"];
+edge [fontname="Noto Sans CJK TC", fontsize=10, color="#526778", fontcolor="#344A5A", arrowsize=0.7];
+A [label="原始文件 + 專家經驗\nDocuments + expert experience", fillcolor="#FFF4D9", color="#B17911"];
+B [label="AI 結構化鍛造 / AI structuring", fillcolor="#E9F0FB", color="#305CA7"];
+C [label="JSON 候選知識 / Candidate knowledge", fillcolor="#E7F4E9", color="#3A7951"];
+D [label="資料契約驗證？ / Contract valid?", fillcolor="#FFF4D9", color="#B17911",shape=diamond,style=filled];
+E [label="人工內容審核？ / Human approved?", fillcolor="#FFF4D9", color="#B17911",shape=diamond,style=filled];
+F [label="退回或保持候選\nReturn or remain candidate", fillcolor="#FCE7E6", color="#B34D49"];
+G [label="正式知識｜來源、版本、適用條件、權限\nReleased knowledge: source, version, conditions, permissions", fillcolor="#E7F4E9", color="#3A7951"];
+H [label="MCP 專業服務｜受權查詢／工具\nMCP service: authorized retrieval / tools", fillcolor="#E9F0FB", color="#305CA7"];
+A -> B [label="輸入 / Input"];
+B -> C [label="產生 / Generate"];
+C -> D [label="檢查 / Validate"];
+D -> F [label="否 / No"];
+D -> E [label="是 / Yes"];
+E -> F [label="否 / No"];
+F -> B [label="修訂 / Revise"];
+E -> G [label="是 / Yes"];
+G -> H [label="發布 / Publish"];
+}

@@ -1,0 +1,28 @@
+flowchart TB
+    A["設備協議說明書<br/>Equipment protocol manual"]
+    style A fill:#FFF4D9,stroke:#B17911,color:#162B3D
+    B["AI Mapper｜解析候選映射<br/>Candidate mapping"]
+    style B fill:#E9F0FB,stroke:#305CA7,color:#162B3D
+    C["唯讀試讀｜狀態、時間、來源<br/>Read-only trial: state, time, source"]
+    style C fill:#E4F5F5,stroke:#147C87,color:#162B3D
+    D{"映射驗證與人工核准？<br/>Verified and approved?"}
+    style D fill:#FFF4D9,stroke:#B17911,color:#162B3D
+    E["退回修訂／不註冊<br/>Revise / do not register"]
+    style E fill:#FCE7E6,stroke:#B34D49,color:#162B3D
+    F["具象 Tag｜版本、UID + CID<br/>Versioned semantic mapping"]
+    style F fill:#E7F4E9,stroke:#3A7951,color:#162B3D
+    G{"獨立證據准入驗證？<br/>Separate L1 admission verified?"}
+    style G fill:#FFF4D9,stroke:#B17911,color:#162B3D
+    H["L1-V / L1-S｜保留血統<br/>Eligible evidence with lineage"]
+    style H fill:#E4F5F5,stroke:#147C87,color:#162B3D
+    I["不取得 L1 資格<br/>Retain original standing"]
+    style I fill:#FCE7E6,stroke:#B34D49,color:#162B3D
+    A -->|"提交 / Submit"| B
+    B -->|"候選 / Candidate"| C
+    C -->|"試讀證據 / Trial evidence"| D
+    D -->|"否 / No"| E
+    E -->|"修訂 / Revise"| B
+    D -->|"是 / Yes"| F
+    F -->|"評審 / Evaluate"| G
+    G -->|"是 / Yes"| H
+    G -->|"否 / No"| I

@@ -1,0 +1,13 @@
+digraph G { rankdir=TB; graph [bgcolor="white", pad="0.16", nodesep="0.32", ranksep="0.43", splines=polyline, fontname="Noto Sans CJK TC", labelloc=t, fontsize=20, label="技術演進 / Technical evolution"];
+node [shape=box, style="rounded,filled", margin="0.16,0.10", fontname="Noto Sans CJK TC", fontsize=13, penwidth=1.4, fontcolor="#162B3D"];
+edge [fontname="Noto Sans CJK TC", fontsize=10, color="#526778", fontcolor="#344A5A", arrowsize=0.7];
+A [label="ASNS v1.4｜證據架構\nPhysical evidence governance", fillcolor="#E4F5F5", color="#147C87"];
+B [label="歷史 EDC｜EdgeAI Data Core\n邊緣記憶 / Edge evidence memory", fillcolor="#E4F5F5", color="#147C87"];
+C [label="2026-12｜現行 EDC\nExpert Digital Counterpart", fillcolor="#E9F0FB", color="#305CA7"];
+D [label="專家知識、Agent 與協作\nKnowledge, agents, collaboration", fillcolor="#E9F0FB", color="#305CA7"];
+E [label="具象數位達人｜專家成果\nEmbodied Digital Craftsman (outcome)", fillcolor="#FFF4D9", color="#B17911"];
+A -> B [label="早期實作 / Historical implementation"];
+B -> C [label="能力延續 / Retained capability"];
+C -> D [label="整合 / Integrates"];
+D -> E [label="專家運用 / Expert uses"];
+}

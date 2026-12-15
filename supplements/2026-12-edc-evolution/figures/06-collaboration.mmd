@@ -1,0 +1,32 @@
+flowchart TB
+    A["人類專家與員工<br/>Human experts and staff"]
+    style A fill:#FFF4D9,stroke:#B17911,color:#162B3D
+    B["Mattermost｜聊天、任務、成果<br/>Chat, tasks and deliverables"]
+    style B fill:#E9F0FB,stroke:#305CA7,color:#162B3D
+    C["電力 BOT｜Hermes<br/>Power BOT"]
+    style C fill:#E9F0FB,stroke:#305CA7,color:#162B3D
+    D["品質 BOT｜Hermes<br/>Quality BOT"]
+    style D fill:#E9F0FB,stroke:#305CA7,color:#162B3D
+    E["採購 BOT｜Hermes<br/>Procurement BOT"]
+    style E fill:#E9F0FB,stroke:#305CA7,color:#162B3D
+    F["電力 MCP＋授權工具<br/>Power MCP + restricted tools"]
+    style F fill:#E7F4E9,stroke:#3A7951,color:#162B3D
+    G["品質 MCP＋授權工具<br/>Quality MCP + restricted tools"]
+    style G fill:#E7F4E9,stroke:#3A7951,color:#162B3D
+    H["採購 MCP＋授權工具<br/>Procurement MCP + restricted tools"]
+    style H fill:#E7F4E9,stroke:#3A7951,color:#162B3D
+    I["身分、父子任務、結果、狀態紀錄<br/>Identity, parent/child tasks, results, states"]
+    style I fill:#E4F5F5,stroke:#147C87,color:#162B3D
+    A -->|"分派／覆核 / Assign/review"| B
+    B -->|"角色授權 / Role scope"| C
+    B -->|"角色授權 / Role scope"| D
+    B -->|"角色授權 / Role scope"| E
+    C -->|"受權 / Authorized"| F
+    D -->|"受權 / Authorized"| G
+    E -->|"受權 / Authorized"| H
+    C -->|"委派 / Delegate"| D
+    D -->|"委派 / Delegate"| E
+    C -->|"追蹤 / Trace"| I
+    D -->|"追蹤 / Trace"| I
+    E -->|"追蹤 / Trace"| I
+    I -->|"成果回報 / Report"| B

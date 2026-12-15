@@ -1,0 +1,18 @@
+digraph G { rankdir=TB; graph [bgcolor="white", pad="0.16", nodesep="0.32", ranksep="0.43", splines=polyline, fontname="Noto Sans CJK TC", labelloc=t, fontsize=20, label="責任邊界 / Independent safety-control boundary"];
+node [shape=box, style="rounded,filled", margin="0.16,0.10", fontname="Noto Sans CJK TC", fontsize=13, penwidth=1.4, fontcolor="#162B3D"];
+edge [fontname="Noto Sans CJK TC", fontsize=10, color="#526778", fontcolor="#344A5A", arrowsize=0.7];
+A [label="物理現場 / Physical site", fillcolor="#E4F5F5", color="#147C87"];
+B [label="ASNS｜唯讀證據 / Read-only evidence", fillcolor="#E4F5F5", color="#147C87"];
+C [label="EDC BOT｜分析、建議、任務\nAnalysis, recommendation, tasks", fillcolor="#E9F0FB", color="#305CA7"];
+D [label="人員審核與有效授權？\nHuman review and valid authorization?", fillcolor="#FFF4D9", color="#B17911",shape=diamond,style=filled];
+E [label="拒絕物理輸出／記錄\nReject physical output / log", fillcolor="#FCE7E6", color="#B34D49"];
+F [label="經獨立工程治理的操作決策\nIndependently governed operating decision", fillcolor="#FFF4D9", color="#B17911"];
+G [label="PLC / SCADA / SIS / 安全聯鎖\nIndependent deterministic control / interlocks", fillcolor="#E4F5F5", color="#147C87"];
+A -> B [label="旁路採集 / Parallel acquisition"];
+B -> C [label="可追溯證據 / Traceable evidence"];
+C -> D [label="建議，非控制 / Recommendation, not control"];
+D -> E [label="否 / No"];
+D -> F [label="是／不等於直接輸出 / Yes, no direct output"];
+F -> G [label="依獨立程序 / Independent procedure"];
+G -> A [label="高速閉環 / High-speed loop"];
+}
